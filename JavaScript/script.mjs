@@ -52,6 +52,11 @@ const baseHabilidades = [
     tipo: "simple",
   },
   {
+    nombre: "TypeScript",
+    icono: "Imagenes/Habilidades/TypeScript.svg",
+    tipo: "simple",
+  },
+  {
     nombre: "Python",
     icono: "Imagenes/Habilidades/Python.svg",
     tipo: "simple",
