@@ -4,7 +4,7 @@
 }
 
 :root {
-  --color-negro: #0f0f0f;
+  --color-negro: #110d11;
   --color-blanco: #ffffff;
   --transicion: 0.4s cubic-bezier(0.4, 0, 0.2, 1);
   --sombra-color: #ffffff1a;
@@ -37,6 +37,16 @@ body.modo-claro {
   color: var(--color-negro);
   --carrusel-color: #eeeeee;
   --sombra-color: #00000026;
+}
+
+::selection {
+  background-color: #eeeeee;
+  color: var(--color-negro);
+}
+
+body.modo-claro ::selection {
+  background-color: var(--color-negro);
+  color: #eeeeee;
 }
 
 .emergente-contenedor {
