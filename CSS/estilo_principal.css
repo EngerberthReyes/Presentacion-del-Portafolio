@@ -28,7 +28,8 @@
   box-sizing: border-box;
 }
 
-.contenedor-proyecto, .contenedor-experiencia,
+.contenedor-proyecto,
+.contenedor-experiencia,
 .cien,
 .cincuenta,
 .seccion-informacion-presentacion,
@@ -38,7 +39,12 @@
   border: 1px solid var(--borde-suave);
   box-shadow: 0 6px 24px 0 var(--sombra-color);
   border-radius: var(--radio-tarjeta);
-  transition: box-shadow var(--transicion), border-color var(--transicion), background-color var(--transicion), color var(--transicion), transform 0.22s ease;
+  transition:
+    box-shadow var(--transicion),
+    border-color var(--transicion),
+    background-color var(--transicion),
+    color var(--transicion),
+    transform 0.22s ease;
 }
 
 .contenedor-proyecto:hover {
@@ -88,9 +94,12 @@ body {
   margin: 0;
   line-height: 1.55;
   overflow-x: hidden;
-  transition: background-color var(--transicion), color var(--transicion);
+  transition:
+    background-color var(--transicion),
+    color var(--transicion);
 }
-body.modo-claro, html.pre-modo-claro body {
+body.modo-claro,
+html.pre-modo-claro body {
   background-color: var(--color-blanco);
   color: #181124;
   --color-texto: #181124;
@@ -99,18 +108,27 @@ body.modo-claro, html.pre-modo-claro body {
   --sombra-color: rgba(109, 40, 217, 0.12);
   --borde-suave: rgba(109, 40, 217, 0.18);
 }
-body.modo-claro ::selection, html.pre-modo-claro body ::selection {
+body.modo-claro ::selection,
+html.pre-modo-claro body ::selection {
   background-color: var(--color-acento-oscuro);
   color: var(--color-blanco);
 }
-body.modo-claro .imagen-enlace:not(.icono-clima), html.pre-modo-claro body .imagen-enlace:not(.icono-clima) {
+body.modo-claro .imagen-enlace:not(.icono-clima),
+html.pre-modo-claro body .imagen-enlace:not(.icono-clima) {
   filter: invert(1);
 }
-body.modo-claro .imagen-habilidades, html.pre-modo-claro body .imagen-habilidades {
+body.modo-claro .imagen-habilidades,
+html.pre-modo-claro body .imagen-habilidades {
   background-color: #000000;
 }
-body.modo-claro .esqueleto, html.pre-modo-claro body .esqueleto {
-  background: linear-gradient(90deg, rgba(109, 40, 217, 0.06) 25%, rgba(109, 40, 217, 0.15) 50%, rgba(109, 40, 217, 0.06) 75%);
+body.modo-claro .esqueleto,
+html.pre-modo-claro body .esqueleto {
+  background: linear-gradient(
+    90deg,
+    rgba(109, 40, 217, 0.06) 25%,
+    rgba(109, 40, 217, 0.15) 50%,
+    rgba(109, 40, 217, 0.06) 75%
+  );
   background-size: 200% 100%;
 }
 body.modal-abierto {
@@ -218,7 +236,10 @@ input:focus-visible + .deslizador {
   display: flex;
   align-items: center;
   justify-content: center;
-  transition: background-color var(--transicion), border-color var(--transicion), transform 0.2s ease;
+  transition:
+    background-color var(--transicion),
+    border-color var(--transicion),
+    transform 0.2s ease;
 }
 .emergente-cerrar:hover {
   transform: scale(1.06);
@@ -362,7 +383,10 @@ input:focus-visible + .deslizador {
   border-radius: var(--radio-control);
   align-items: center;
   justify-content: center;
-  transition: transform 0.2s ease, background-color var(--transicion), border-color var(--transicion);
+  transition:
+    transform 0.2s ease,
+    background-color var(--transicion),
+    border-color var(--transicion);
 }
 
 .imagen-enlace {
@@ -463,7 +487,9 @@ input:focus-visible + .deslizador {
   border-radius: var(--radio-control);
   margin-top: 0.75rem;
   border: 1px solid var(--borde-suave);
-  transition: transform 0.25s ease, border-color 0.25s ease;
+  transition:
+    transform 0.25s ease,
+    border-color 0.25s ease;
 }
 .imagen-proyecto:hover {
   transform: scale(1.015);
@@ -489,7 +515,11 @@ input:focus-visible + .deslizador {
   background-color: transparent;
   border: 1.5px solid var(--color-acento);
   border-radius: var(--radio-control);
-  transition: background-color var(--transicion), color var(--transicion), border-color var(--transicion), transform 0.2s ease;
+  transition:
+    background-color var(--transicion),
+    color var(--transicion),
+    border-color var(--transicion),
+    transform 0.2s ease;
   cursor: pointer;
   font-size: 0.875rem;
 }
@@ -531,8 +561,24 @@ input:focus-visible + .deslizador {
   height: 900px;
   overflow: hidden;
   border-radius: var(--radio-control);
-  -webkit-mask-image: linear-gradient(to bottom, transparent 0%, rgba(0, 0, 0, 0.85) 8%, #000000 16%, #000000 84%, rgba(0, 0, 0, 0.85) 92%, transparent 100%);
-  mask-image: linear-gradient(to bottom, transparent 0%, rgba(0, 0, 0, 0.85) 8%, #000000 16%, #000000 84%, rgba(0, 0, 0, 0.85) 92%, transparent 100%);
+  -webkit-mask-image: linear-gradient(
+    to bottom,
+    transparent 0%,
+    rgba(0, 0, 0, 0.85) 8%,
+    #000000 16%,
+    #000000 84%,
+    rgba(0, 0, 0, 0.85) 92%,
+    transparent 100%
+  );
+  mask-image: linear-gradient(
+    to bottom,
+    transparent 0%,
+    rgba(0, 0, 0, 0.85) 8%,
+    #000000 16%,
+    #000000 84%,
+    rgba(0, 0, 0, 0.85) 92%,
+    transparent 100%
+  );
 }
 .carrusel .logos {
   display: flex;
@@ -550,7 +596,11 @@ input:focus-visible + .deslizador {
   height: 2.75rem;
   padding: 0.25rem;
   object-fit: contain;
-  transition: transform 0.25s ease, filter var(--transicion), background-color var(--transicion), border-color var(--transicion);
+  transition:
+    transform 0.25s ease,
+    filter var(--transicion),
+    background-color var(--transicion),
+    border-color var(--transicion);
   user-select: none;
   border-radius: var(--radio-control);
   border: 1px solid var(--borde-suave);
@@ -619,7 +669,11 @@ input:focus-visible + .deslizador {
   background-color: #000000;
   padding: 0.35rem;
   object-fit: contain;
-  transition: transform 0.25s ease, filter var(--transicion), background-color var(--transicion), border-color var(--transicion);
+  transition:
+    transform 0.25s ease,
+    filter var(--transicion),
+    background-color var(--transicion),
+    border-color var(--transicion);
   user-select: none;
   flex-shrink: 0;
 }
@@ -647,7 +701,13 @@ input:focus-visible + .deslizador {
   opacity: 0;
   visibility: hidden;
   transform: translateY(80px);
-  transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.3s ease, visibility 0.3s, background-color var(--transicion), color var(--transicion), border-color var(--transicion);
+  transition:
+    transform 0.4s cubic-bezier(0.4, 0, 0.2, 1),
+    opacity 0.3s ease,
+    visibility 0.3s,
+    background-color var(--transicion),
+    color var(--transicion),
+    border-color var(--transicion);
 }
 .boton-subir.mostrar {
   opacity: 1;
@@ -661,7 +721,12 @@ input:focus-visible + .deslizador {
 }
 
 .esqueleto {
-  background: linear-gradient(90deg, rgba(167, 139, 250, 0.07) 25%, rgba(167, 139, 250, 0.18) 50%, rgba(167, 139, 250, 0.07) 75%);
+  background: linear-gradient(
+    90deg,
+    rgba(167, 139, 250, 0.07) 25%,
+    rgba(167, 139, 250, 0.18) 50%,
+    rgba(167, 139, 250, 0.07) 75%
+  );
   width: 60px;
   height: 34px;
   border-radius: var(--radio-control);
@@ -742,11 +807,6 @@ input:focus-visible + .deslizador {
   }
   .seccion-central {
     padding: 1rem;
-  }
-  .seccion-experiencia,
-  .seccion-educacion,
-  .seccion-general-proyectos {
-    margin-top: 1.65rem;
   }
   .experiencia,
   .educacion,
