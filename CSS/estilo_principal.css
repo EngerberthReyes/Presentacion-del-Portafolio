@@ -52,7 +52,6 @@
   justify-content: space-between;
   overflow: hidden;
   background-color: var(--superficie-elevada);
-  border: 1px solid var(--borde-suave);
   box-shadow: 0 6px 24px 0 var(--sombra-color);
   border-radius: var(--radio-tarjeta);
   will-change: transform;
@@ -70,7 +69,6 @@
 
 .seccion-sobre-mi {
   background-color: var(--superficie-elevada);
-  border: 1px solid var(--borde-suave);
   box-shadow: 0 6px 24px 0 var(--sombra-color);
   border-radius: var(--radio-tarjeta);
   padding: 1.1rem 1.25rem;
@@ -250,7 +248,6 @@ input:focus-visible + .deslizador {
   overflow: auto;
   scrollbar-width: thin;
   scrollbar-color: var(--borde-suave) transparent;
-  border: 1px solid var(--borde-suave);
   animation: none;
   will-change: transform, opacity;
 }
@@ -564,6 +561,7 @@ input:focus-visible + .deslizador {
   padding: 1rem;
   margin-top: 1.5rem;
   text-align: center;
+  box-shadow: none;
 }
 
 .texto-pie {
@@ -633,7 +631,6 @@ input:focus-visible + .deslizador {
     border-color var(--transicion);
   user-select: none;
   border-radius: var(--radio-control);
-  border: 1px solid var(--borde-suave);
   box-shadow: 0 0 18px var(--sombra-color);
   background-color: var(--superficie-icono);
   flex-shrink: 0;
@@ -720,14 +717,14 @@ input:focus-visible + .deslizador {
   height: 46px;
   background-color: var(--superficie-icono);
   color: var(--color-texto);
-  border: 1.5px solid var(--color-acento);
+  border: none;
   border-radius: var(--radio-tarjeta);
   cursor: pointer;
   z-index: 200;
   display: flex;
   align-items: center;
   justify-content: center;
-  box-shadow: 0 6px 20px var(--sombra-color);
+  box-shadow: inset 0px 0px 20px 20px var(--sombra-color);
   opacity: 0;
   visibility: hidden;
   transform: translate3d(0, 24px, 0);
