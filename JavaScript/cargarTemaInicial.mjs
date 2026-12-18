@@ -1,4 +1,4 @@
-(() => {
+const cargarTema = () => {
   try {
     const guardado = localStorage.getItem("portafolio_tema_oscuro");
     const esOscuro = guardado === null ? true : guardado === "true";
@@ -14,4 +14,6 @@
       );
     }
   } catch {}
-})();
+};
+
+cargarTema();

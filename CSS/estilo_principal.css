@@ -1,6 +1,6 @@
 @font-face {
-  font-family: "JetBrainsMono-ExtraLight";
-  src: url("../JetBrains Mono/JetBrainsMono-ExtraLight.ttf");
+  font-family: "NotoSansRegular";
+  src: url("../Fuentes de Letra/Noto-Sans-Regular.woff2");
   font-display: swap;
 }
 :root {
@@ -82,7 +82,7 @@
 }
 
 body {
-  font-family: "JetBrainsMono-ExtraLight", monospace;
+  font-family: "NotoSansRegular", sans-serif, monospace;
   background-color: var(--color-negro);
   color: var(--color-texto);
   margin: 0;
@@ -315,6 +315,10 @@ input:focus-visible + .deslizador {
   word-break: break-word;
 }
 
+.residencia {
+  margin: 0.7rem 0;
+}
+
 .titulo-habilidades {
   font-size: clamp(1.08rem, 1.55vw, 1.25rem);
   line-height: 1.3;
@@ -468,6 +472,7 @@ input:focus-visible + .deslizador {
 
 .parrafo-proyecto {
   margin: 0.7rem 0 1.05rem 0;
+  text-align: center;
 }
 
 .seccion-boton {

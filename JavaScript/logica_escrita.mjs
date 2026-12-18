@@ -3,14 +3,14 @@ const datosPortafolio = {
     "Me describo como una persona capaz de ser flexible en cualquier ambiente laboral y dar siempre lo mejor de mí en cualquier tipo de proyecto, al mismo tiempo que me esfuerzo por trabajar en equipo y ser alguien con la facultad de ser eficiente y eficaz.",
   experiencias: [
     {
-      puesto: "Pasantía Profesional - 360 Horas Laborales",
-      periodo: "ENE 2025 - ABR 2025",
+      puesto: "Pasantía Profesional Durando 360 Horas Laborales",
+      periodo: "ENE 2025 Hasta el ABR 2025",
       descripcion:
         "Aporte un proyecto como pasante en el área de tecnología e informática en el Instituto Nacional de Higiene “Rafael Rangel”. Tutor Empresarial: Lic. Tomás Díaz.",
     },
     {
-      puesto: "Soporte Técnico",
-      periodo: "NOV 2023 - ABR 2024",
+      puesto: "Soporte Técnico en el IUJO",
+      periodo: "NOV 2023 Hasta el ABR 2024",
       descripcion:
         "Colaboré como soporte técnico en el área de apartado informático en el Instituto Universitario Jesús Obrero (IUJO).",
     },
@@ -18,21 +18,21 @@ const datosPortafolio = {
   educacion: [
     {
       titulo: "Técnico Superior Universitario en Informática",
-      fecha: "[2022 - 2025]",
+      fecha: "2022 Hasta el 2025",
       descripcion:
-        "Obtenido en el Instituto Universitario Jesús Obrero - Sede Caracas en Caracas - Venezuela.",
+        "Obtenido en el Instituto Universitario Jesús Obrero - Sede Caracas en Caracas, Venezuela.",
       anchoCompleto: false,
     },
     {
-      titulo: "U.E.C.P La Sagrada Familia [Secundaria]",
-      fecha: "[2016 - 2021]",
-      descripcion: "Obtenido en Caracas, Venezuela.",
+      titulo: "Bachiller Egresado en Ciencias",
+      fecha: "2016 Hasta el 2021",
+      descripcion: 'Obtenido en Unidad Educativa Colegio Parroquial "La Sagrada Familia" en Caracas, Venezuela.',
       anchoCompleto: false,
     },
     {
-      titulo: "U.E Fe y Alegría - Caracas [Primaria]",
-      fecha: "[2008 - 2016]",
-      descripcion: "Obtenido en Caracas, Venezuela.",
+      titulo: "Primaria",
+      fecha: "2008 Hasta el 2016",
+      descripcion: "Obtenido en Unidad Educativa Fe y Alegría en Caracas, Venezuela.",
       anchoCompleto: true,
     },
   ],
