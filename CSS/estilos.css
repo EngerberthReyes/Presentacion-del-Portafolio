@@ -279,19 +279,13 @@ input:focus-visible + .deslizador {
   align-items: stretch;
   gap: 1rem;
   padding: 1.35rem;
-  margin-bottom: 1rem;
+  margin-bottom: 1.5rem;
   flex-wrap: wrap;
 }
 
 .seccion-informacion-presentacion > section:first-child {
   flex: 1 1 240px;
   min-width: 0;
-}
-
-.seccion-experiencia,
-.seccion-educacion,
-.seccion-general-proyectos {
-  margin-top: 1rem;
 }
 
 .titulo-nombre {
@@ -302,17 +296,10 @@ input:focus-visible + .deslizador {
   word-break: break-word;
 }
 
-.experiencia {
-  margin-bottom: 1.15rem;
-  padding-top: 0.25rem;
-}
-
-.educacion {
-  padding-top: 0.25rem;
-}
-
+.experiencia,
+.educacion,
 .proyectos {
-  margin-bottom: 1.15rem;
+  margin: 1.15rem 0;
   padding-top: 0.25rem;
 }
 
@@ -751,6 +738,9 @@ body.modo-claro .imagen-habilidades,
     rgba(167, 139, 250, 0.18) 50%,
     rgba(167, 139, 250, 0.07) 75%
   );
+  width: 60px;
+  height: 34px;
+  border-radius: 34px;
   background-size: 200% 100%;
   animation: brillo 1.4s infinite linear;
   border-radius: var(--radio-control);
@@ -764,6 +754,11 @@ body.modo-claro .esqueleto {
     rgba(109, 40, 217, 0.06) 75%
   );
   background-size: 200% 100%;
+}
+
+.esqueleto-dos {
+  width: 170px;
+  height: 38px;
 }
 
 @keyframes brillo {
