@@ -28,29 +28,65 @@
   box-sizing: border-box;
 }
 
-.contenedor-proyecto,
 .contenedor-experiencia,
 .cien,
 .cincuenta,
 .seccion-informacion-presentacion,
-.seccion-sobre-mi,
 .pie-portafolio {
   background-color: var(--superficie-elevada);
-  border: 1px solid var(--borde-suave);
   box-shadow: 0 6px 24px 0 var(--sombra-color);
   border-radius: var(--radio-tarjeta);
   transition:
     box-shadow var(--transicion),
     border-color var(--transicion),
     background-color var(--transicion),
-    color var(--transicion),
-    transform 0.22s ease;
+    color var(--transicion);
+}
+
+.contenedor-proyecto {
+  flex: 1 1 calc(50% - 0.5rem);
+  min-width: 250px;
+  padding: 1.1rem 1.25rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  overflow: hidden;
+  background-color: var(--superficie-elevada);
+  border: 1px solid var(--borde-suave);
+  box-shadow: 0 6px 24px 0 var(--sombra-color);
+  border-radius: var(--radio-tarjeta);
+  will-change: transform;
+  transition:
+    box-shadow var(--transicion),
+    border-color var(--transicion),
+    background-color var(--transicion),
+    color var(--transicion);
 }
 
 .contenedor-proyecto:hover {
   border-color: rgba(167, 139, 250, 0.42);
   box-shadow: 0 8px 28px 0 var(--sombra-color);
-  transform: translateY(-2px);
+}
+
+.seccion-sobre-mi {
+  background-color: var(--superficie-elevada);
+  border: 1px solid var(--borde-suave);
+  box-shadow: 0 6px 24px 0 var(--sombra-color);
+  border-radius: var(--radio-tarjeta);
+  padding: 1.1rem 1.25rem;
+  margin: 0;
+  transition:
+    box-shadow var(--transicion),
+    border-color var(--transicion),
+    background-color var(--transicion),
+    color var(--transicion);
+}
+
+.seccion-sobre-mi.estado-real.visible {
+  display: block;
+  width: 100%;
+  padding: 1.1rem 1.25rem;
+  margin: 0;
 }
 
 .oculto,
@@ -215,7 +251,8 @@ input:focus-visible + .deslizador {
   scrollbar-width: thin;
   scrollbar-color: var(--borde-suave) transparent;
   border: 1px solid var(--borde-suave);
-  animation: entrarVentana 0.28s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  animation: none;
+  will-change: transform, opacity;
 }
 .emergente-ventana.cerrar-animacion {
   animation: salirVentana 0.22s ease-in forwards;
@@ -231,7 +268,6 @@ input:focus-visible + .deslizador {
   color: var(--color-blanco);
   width: 2.25rem;
   height: 2.25rem;
-  border: 1px solid var(--borde-suave);
   border-radius: var(--radio-control);
   display: flex;
   align-items: center;
@@ -281,15 +317,6 @@ input:focus-visible + .deslizador {
 
 .contenedor-experiencia {
   padding: 1.1rem 1.25rem;
-}
-
-.contenedor-proyecto {
-  flex: 1 1 calc(50% - 0.5rem);
-  min-width: 250px;
-  padding: 1.1rem 1.25rem;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
 }
 
 .seccion-informacion-presentacion {
@@ -444,11 +471,6 @@ input:focus-visible + .deslizador {
   align-self: stretch;
 }
 
-.seccion-sobre-mi {
-  padding: 1.15rem 1.25rem;
-  margin-top: 0.5rem;
-}
-
 .lista-experiencia {
   display: flex;
   flex-direction: column;
@@ -456,7 +478,7 @@ input:focus-visible + .deslizador {
 }
 
 .parrafo {
-  margin: 0.5rem 0 0 0;
+  margin: 0;
 }
 
 .flex-educacion,
@@ -487,13 +509,14 @@ input:focus-visible + .deslizador {
   border-radius: var(--radio-control);
   margin-top: 0.75rem;
   border: 1px solid var(--borde-suave);
+  will-change: transform;
   transition:
-    transform 0.25s ease,
-    border-color 0.25s ease;
+    border-color 0.25s ease,
+    box-shadow 0.25s ease;
 }
 .imagen-proyecto:hover {
-  transform: scale(1.015);
   border-color: var(--color-acento);
+  box-shadow: 0 6px 18px var(--sombra-color);
 }
 
 .parrafo-proyecto {
@@ -528,6 +551,13 @@ input:focus-visible + .deslizador {
   color: var(--color-blanco);
   border-color: var(--color-acento);
   transform: translateY(-1px);
+}
+
+.boton-descarga {
+  transition:
+    background-color var(--transicion),
+    color var(--transicion),
+    border-color var(--transicion);
 }
 
 .pie-portafolio {
@@ -686,9 +716,9 @@ input:focus-visible + .deslizador {
   position: fixed;
   bottom: 1.25rem;
   right: 1.25rem;
-  width: 45px;
-  height: 45px;
-  background-color: #000000;
+  width: 46px;
+  height: 46px;
+  background-color: var(--superficie-icono);
   color: var(--color-texto);
   border: 1.5px solid var(--color-acento);
   border-radius: var(--radio-tarjeta);
@@ -697,27 +727,55 @@ input:focus-visible + .deslizador {
   display: flex;
   align-items: center;
   justify-content: center;
-  box-shadow: 0 4px 18px var(--sombra-color);
+  box-shadow: 0 6px 20px var(--sombra-color);
   opacity: 0;
   visibility: hidden;
-  transform: translateY(80px);
+  transform: translate3d(0, 24px, 0);
   transition:
-    transform 0.4s cubic-bezier(0.4, 0, 0.2, 1),
-    opacity 0.3s ease,
-    visibility 0.3s,
+    transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 0.28s ease,
+    visibility 0.28s ease,
     background-color var(--transicion),
-    color var(--transicion),
-    border-color var(--transicion);
+    border-color var(--transicion),
+    box-shadow var(--transicion);
 }
 .boton-subir.mostrar {
   opacity: 1;
   visibility: visible;
-  transform: translateY(0);
+  transform: translate3d(0, 0, 0);
 }
-.boton-subir:hover {
-  transform: scale(1.08);
+.boton-subir.mostrar:hover {
+  transform: translate3d(0, -4px, 0) scale(1.05);
   background-color: var(--color-acento);
-  color: var(--color-blanco);
+  border-color: var(--color-acento);
+  box-shadow: 0 10px 26px rgba(124, 77, 255, 0.32);
+}
+.boton-subir.mostrar:active {
+  transform: translate3d(0, -1px, 0) scale(0.97);
+}
+
+.icono-subir {
+  width: 1.25rem;
+  height: 1.25rem;
+  object-fit: contain;
+  display: block;
+  transition:
+    transform 0.3s cubic-bezier(0.22, 1, 0.36, 1),
+    filter var(--transicion);
+}
+
+.boton-subir:hover .icono-subir {
+  transform: translate3d(0, -3px, 0);
+}
+
+body.modo-claro .icono-subir,
+html.pre-modo-claro body .icono-subir {
+  filter: invert(1);
+}
+
+body.modo-claro .boton-subir.mostrar:hover .icono-subir,
+html.pre-modo-claro body .boton-subir.mostrar:hover .icono-subir {
+  filter: invert(0);
 }
 
 .esqueleto {
@@ -864,5 +922,3 @@ input:focus-visible + .deslizador {
     transition-duration: 0.01ms;
   }
 }
-
-/*# sourceMappingURL=estilo_principal.css.map */
