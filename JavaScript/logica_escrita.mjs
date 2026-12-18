@@ -27,14 +27,14 @@ const datosPortafolio = {
       titulo: "Bachiller en Ciencias",
       fecha: "2016 Hasta el 2021",
       descripcion:
-        'Obtenido en Unidad Educativa Colegio Parroquial "La Sagrada Familia" en Caracas, Venezuela.',
+        'Obtenido en la Unidad Educativa Colegio Parroquial "La Sagrada Familia" en Caracas, Venezuela.',
       anchoCompleto: false,
     },
     {
       titulo: "Primaria",
       fecha: "2008 Hasta el 2016",
       descripcion:
-        "Obtenido en Unidad Educativa Fe y Alegría en Caracas, Venezuela.",
+        "Obtenido en la Unidad Educativa Fe y Alegría en Caracas, Venezuela.",
       anchoCompleto: true,
     },
   ],
