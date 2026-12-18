@@ -103,7 +103,7 @@ body.modo-claro ::selection, html.pre-modo-claro body ::selection {
   background-color: var(--color-acento-oscuro);
   color: var(--color-blanco);
 }
-body.modo-claro .imagen-enlace, html.pre-modo-claro body .imagen-enlace {
+body.modo-claro .imagen-enlace:not(.icono-clima), html.pre-modo-claro body .imagen-enlace:not(.icono-clima) {
   filter: invert(1);
 }
 body.modo-claro .imagen-habilidades, html.pre-modo-claro body .imagen-habilidades {
