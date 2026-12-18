@@ -24,7 +24,7 @@ const datosPortafolio = {
       anchoCompleto: false,
     },
     {
-      titulo: "Bachiller Egresado en Ciencias",
+      titulo: "Bachiller en Ciencias",
       fecha: "2016 Hasta el 2021",
       descripcion:
         'Obtenido en Unidad Educativa Colegio Parroquial "La Sagrada Familia" en Caracas, Venezuela.',
