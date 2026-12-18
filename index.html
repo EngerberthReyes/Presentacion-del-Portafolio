@@ -4,6 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Portafolio de Engerberth Reyes</title>
+    <script src="JavaScript/arranque.mjs"></script>
     <link rel="stylesheet" href="CSS/estilos.css" />
     <link rel="shortcut icon" href="Imagenes/Pergamino.png" type="image/png" />
   </head>
@@ -11,13 +12,42 @@
     <section class="seccion-central">
       <section class="flex-informacion">
         <section class="seccion-informacion">
-          <section class="seccion-informacion-presentacion">
+          <section
+            class="seccion-informacion-presentacion estado-esqueleto visible"
+          >
+            <section>
+              <section class="esqueleto esqueleto-titulo-primario"></section>
+              <section class="esqueleto esqueleto-texto"></section>
+              <section class="esqueleto esqueleto-texto corto"></section>
+              <section class="seccion-enlaces">
+                <section class="seccion-flex-enlaces">
+                  <section class="esqueleto esqueleto-icono"></section>
+                  <section class="esqueleto esqueleto-icono"></section>
+                  <section class="esqueleto esqueleto-icono"></section>
+                  <section class="esqueleto esqueleto-icono"></section>
+                </section>
+                <section class="esqueleto esqueleto-texto corto"></section>
+                <section class="esqueleto esqueleto-texto corto"></section>
+              </section>
+            </section>
+            <section class="contenedor-centrado">
+              <section
+                class="esqueleto"
+                style="width: 60px; height: 34px; border-radius: 34px"
+              ></section>
+              <section
+                class="esqueleto"
+                style="width: 170px; height: 38px"
+              ></section>
+            </section>
+          </section>
+          <section class="seccion-informacion-presentacion estado-real oculto">
             <section>
               <h1 class="titulo-nombre">Engerberth Javier Reyes Boxil</h1>
               <h2 class="titulo">
                 Programador / Desarrollador Web / Full Stack
               </h2>
-              <h2 class="titulo sub-titulo">Caracas, Venezuela</h2>
+              <h2 class="titulo sub-titulo">Caracas, Venezuela.</h2>
               <section class="seccion-enlaces">
                 <section class="seccion-flex-enlaces">
                   <a
@@ -87,12 +117,7 @@
             </section>
             <section class="contenedor-centrado">
               <label class="switch">
-                <input
-                  type="checkbox"
-                  class="palanca"
-                  checked
-                  onchange="cambiarModo()"
-                />
+                <input type="checkbox" class="palanca" checked />
                 <section class="deslizador">
                   <img
                     class="imagen-enlace icono-clima"
@@ -111,80 +136,92 @@
               >
             </section>
           </section>
-          <h1 class="titulo-nombre">Perfil</h1>
-          <section class="seccion-sobre-mi">
-            <p class="parrafo">
-              Me describo como una persona capaz de ser flexible en cualquier
-              ambiente laboral y dar siempre lo mejor de mí en cualquier tipo de
-              proyecto, al mismo tiempo que me esfuerzo por trabajar en equipo y
-              ser alguien con la facultad de ser eficiente y eficaz.
-            </p>
+          <section
+            class="esqueleto esqueleto-titulo-seccion estado-esqueleto visible"
+          ></section>
+          <h2 class="titulo-nombre estado-real oculto">Perfil</h2>
+          <section class="seccion-sobre-mi estado-esqueleto visible">
+            <section class="esqueleto esqueleto-texto"></section>
+            <section class="esqueleto esqueleto-texto"></section>
+            <section class="esqueleto esqueleto-texto corto"></section>
           </section>
-          <section class="seccion-experiencia">
-            <h1 class="titulo-nombre experiencia">Experiencia Laboral</h1>
-            <section class="contenedor-experiencia">
-              <h2 class="sub-titulo">
-                Pasantía Profesional - 360 Horas Laborales
-              </h2>
-              <h2 class="sub-titulo">ENE 2025 - ABR 2025</h2>
-              <p class="parrafo">
-                Aporte un proyecto como pasante en el área de tecnología e
-                informática en el Instituto Nacional de Higiene “Rafael Rangel”.
-                Tutor Empresarial: Lic. Tomás Díaz.
-              </p>
+          <section class="seccion-sobre-mi estado-real oculto">
+            <p class="parrafo texto-perfil"></p>
+          </section>
+          <section class="seccion-experiencia estado-esqueleto visible">
+            <section
+              class="esqueleto esqueleto-titulo-seccion experiencia"
+            ></section>
+            <section class="lista-experiencia">
+              <section class="contenedor-experiencia">
+                <section class="esqueleto esqueleto-titulo-primario"></section>
+                <section class="esqueleto esqueleto-texto corto"></section>
+                <section class="esqueleto esqueleto-texto"></section>
+              </section>
+              <section class="contenedor-experiencia">
+                <section class="esqueleto esqueleto-titulo-primario"></section>
+                <section class="esqueleto esqueleto-texto corto"></section>
+                <section class="esqueleto esqueleto-texto"></section>
+              </section>
             </section>
           </section>
-          <section class="seccion-experiencia">
-            <section class="contenedor-experiencia">
-              <h2 class="sub-titulo">Soporte Técnico</h2>
-              <h2 class="sub-titulo">NOV 2023 - ABR 2024</h2>
-              <p class="parrafo">
-                Colaboré como soporte técnico en el área de apartado informático
-                en el Instituto Universitario Jesús Obrero (IUJO).
-              </p>
-            </section>
+          <section class="seccion-experiencia estado-real oculto">
+            <h2 class="titulo-nombre experiencia">Experiencia Laboral</h2>
+            <section class="lista-experiencia"></section>
           </section>
-          <section class="seccion-educacion">
-            <h1 class="titulo-nombre educacion">Educación</h1>
+          <section class="seccion-educacion estado-esqueleto visible">
+            <section
+              class="esqueleto esqueleto-titulo-seccion educacion"
+            ></section>
             <section class="flex-educacion">
-              <section class="seccion-educacion cincuenta">
-                <h1 class="titulo-nombre grados-educacion">
-                  <h2 class="sub-titulo">
-                    Técnico Superior Universitario en Informática
-                  </h2>
-                  <h2 class="sub-titulo">[2022 - 2025]</h2>
-                  <p class="parrafo">
-                    Obtenido en el Instituto Universitario Jesús Obrero - Sede
-                    Caracas en Caracas - Venezuela.
-                  </p>
-                </h1>
+              <section class="cincuenta">
+                <section class="esqueleto esqueleto-titulo-primario"></section>
+                <section class="esqueleto esqueleto-texto corto"></section>
+                <section class="esqueleto esqueleto-texto"></section>
               </section>
-              <section class="seccion-educacion cincuenta">
-                <h1 class="titulo-nombre grados-educacion">
-                  <h2 class="sub-titulo">Secundaria</h2>
-                  <h2 class="sub-titulo">[2016 - 2021]</h2>
-                  <p class="parrafo">
-                    Obtenido en U.E.C.P La Sagrada Familia - Caracas, Venezuela.
-                  </p>
-                </h1>
+              <section class="cincuenta">
+                <section class="esqueleto esqueleto-titulo-primario"></section>
+                <section class="esqueleto esqueleto-texto corto"></section>
+                <section class="esqueleto esqueleto-texto"></section>
               </section>
-              <section class="seccion-educacion cien">
-                <h1 class="titulo-nombre grados-educacion">
-                  <h2 class="sub-titulo">Primaria</h2>
-                  <h2 class="sub-titulo">[2008 - 2016]</h2>
-                  <p class="parrafo">
-                    Obtenido en U.E Fe y Alegría - Caracas, Venezuela.
-                  </p>
-                </h1>
+              <section class="cien">
+                <section class="esqueleto esqueleto-titulo-primario"></section>
+                <section class="esqueleto esqueleto-texto corto"></section>
+                <section class="esqueleto esqueleto-texto"></section>
               </section>
             </section>
+          </section>
+          <section class="seccion-educacion estado-real oculto">
+            <h2 class="titulo-nombre educacion">Educación</h2>
+            <section class="flex-educacion contenedor-educacion"></section>
           </section>
           <section class="seccion-general-proyectos">
-            <h1 class="titulo-nombre proyectos">Proyectos</h1>
-            <section class="seccion-proyectos">
+            <section
+              class="esqueleto esqueleto-titulo-seccion proyectos estado-esqueleto visible"
+            ></section>
+            <h2 class="titulo-nombre proyectos estado-real oculto">
+              Proyectos
+            </h2>
+            <section
+              class="seccion-proyectos-esqueleto estado-esqueleto visible"
+            >
+              <section class="contenedor-proyecto">
+                <section class="esqueleto esqueleto-titulo-primario"></section>
+                <section class="esqueleto esqueleto-img"></section>
+                <section class="esqueleto esqueleto-texto"></section>
+                <section class="esqueleto esqueleto-texto corto"></section>
+              </section>
+              <section class="contenedor-proyecto">
+                <section class="esqueleto esqueleto-titulo-primario"></section>
+                <section class="esqueleto esqueleto-img"></section>
+                <section class="esqueleto esqueleto-texto"></section>
+                <section class="esqueleto esqueleto-texto corto"></section>
+              </section>
+            </section>
+            <section class="seccion-proyectos estado-real oculto">
               <template class="plantilla-proyecto">
                 <section class="contenedor-proyecto">
-                  <h2 class="sub-titulo titulo-proyecto"></h2>
+                  <h3 class="sub-titulo titulo-proyecto"></h3>
                   <img src="" alt="" class="imagen-proyecto abrir-emergente" />
                   <p class="parrafo-proyecto"></p>
                   <section class="seccion-boton">
@@ -196,11 +233,39 @@
               </template>
             </section>
           </section>
+          <footer class="pie-portafolio estado-real oculto">
+            <p class="texto-pie"></p>
+          </footer>
         </section>
         <section class="seccion-habilidades">
-          <h1 class="titulo-nombre titulo-habilidades">Habilidades</h1>
-          <section class="carrusel">
-            <section class="logos" aria-hidden>
+          <section
+            class="esqueleto esqueleto-titulo-habilidades estado-esqueleto visible"
+          ></section>
+          <h2 class="titulo-nombre titulo-habilidades estado-real oculto">
+            Habilidades
+          </h2>
+          <section class="carrusel estado-esqueleto visible">
+            <section class="logos" aria-hidden="true">
+              <section class="seccion-flex-logos">
+                <section class="esqueleto esqueleto-icono"></section>
+                <section class="esqueleto esqueleto-texto-corto"></section>
+              </section>
+              <section class="seccion-flex-logos">
+                <section class="esqueleto esqueleto-icono"></section>
+                <section class="esqueleto esqueleto-texto-corto"></section>
+              </section>
+              <section class="seccion-flex-logos">
+                <section class="esqueleto esqueleto-icono"></section>
+                <section class="esqueleto esqueleto-texto-corto"></section>
+              </section>
+              <section class="seccion-flex-logos">
+                <section class="esqueleto esqueleto-icono"></section>
+                <section class="esqueleto esqueleto-texto-corto"></section>
+              </section>
+            </section>
+          </section>
+          <section class="carrusel estado-real oculto">
+            <section class="logos" aria-hidden="true">
               <template class="plantilla-habilidad">
                 <section class="seccion-flex-logos">
                   <img class="imagen-habilidades" src="" alt="" title="" />
@@ -212,6 +277,7 @@
         </section>
       </section>
     </section>
+
     <button class="boton-subir btnScrollTop" title="Subir al Inicio">
       <img
         src="Imagenes/Imagenes Enlazadas/Flecha.svg"
@@ -219,10 +285,14 @@
         class="icono-subir"
       />
     </button>
-    <section class="emergente-contenedor">
+    <section class="emergente-contenedor" aria-hidden="true">
       <section class="emergente-capa-fondo"></section>
       <section class="emergente-ventana">
-        <img src="Imagenes/Imagenes Enlazadas/X.svg" class="emergente-cerrar" />
+        <img
+          src="Imagenes/Imagenes Enlazadas/X.svg"
+          alt="Cerrar ventana"
+          class="emergente-cerrar"
+        />
         <img src="" alt="Vista ampliada" class="emergente-imagen" />
       </section>
     </section>
