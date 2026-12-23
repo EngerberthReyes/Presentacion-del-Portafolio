@@ -28,6 +28,18 @@
   box-sizing: border-box;
 }
 
+.seccion-persona {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 0.7rem;
+}
+
+.imagen-representativa {
+  width: 64px;
+  border-radius: 50%;
+}
+
 .contenedor-experiencia,
 .cien,
 .cincuenta,
@@ -336,6 +348,10 @@ input:focus-visible + .deslizador {
   letter-spacing: -0.015em;
   margin: 0 0 0.7rem 0;
   word-break: break-word;
+}
+
+.titulo-nombre.persona {
+  margin: 0;
 }
 
 .experiencia,
@@ -839,6 +855,10 @@ html.pre-modo-claro body .boton-subir.mostrar:hover .icono-subir {
 }
 
 @media (min-width: 768px) and (max-width: 1565px) {
+  .imagen-representativa {
+    width: 45px;
+  }
+
   .seccion-informacion {
     width: 62%;
   }
@@ -860,6 +880,11 @@ html.pre-modo-claro body .boton-subir.mostrar:hover .icono-subir {
   :root {
     --carrusel-gap: 1rem;
   }
+
+  .imagen-representativa {
+    width: 45px;
+  }
+
   .seccion-central {
     padding: 1rem;
   }

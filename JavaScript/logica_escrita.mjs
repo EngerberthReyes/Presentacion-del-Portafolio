@@ -40,25 +40,12 @@ const datosPortafolio = {
   ],
   proyectos: [
     {
-      subTitulo: "CMS [Sistema de Gestión de Contenidos]",
-      imagen: "Imagenes/Imagenes de Proyectos/CMS.png",
-      parrafoProyecto: "CMS donde se pueden publicar cualquier cosa [CRUD].",
-      enlaceProyecto: "https://github.com/EngerberthReyes/CMS-EngRys",
-    },
-    {
-      subTitulo: "Clon de YouTube [Generalmente Estático]",
-      imagen: "Imagenes/Imagenes de Proyectos/Clon de Youtube.png",
+      subTitulo: "Content Management System",
+      imagen: "Imagenes/Imagenes de Proyectos/Content Management System.png",
       parrafoProyecto:
-        "Simple Clon de YouTube, funcional en la visualización de los videos.",
-      enlaceProyecto: "https://github.com/EngerberthReyes/Clon-de-YouTube",
-    },
-    {
-      subTitulo: "Reproductor de Música",
-      imagen: "Imagenes/Imagenes de Proyectos/Reproductor de Música.png",
-      parrafoProyecto:
-        "Reproductor de música con soporte para importar archivos mediante arrastre.",
+        "Es un sistema de Gestión de Contenidos en el cual se puede publicar cualquier comentario o imagen [CRUD].",
       enlaceProyecto:
-        "https://github.com/EngerberthReyes/Reproductor-de-Musica",
+        "https://github.com/EngerberthReyes/Content-Management-System",
     },
     {
       subTitulo: "Apartado Legal",
@@ -66,6 +53,21 @@ const datosPortafolio = {
       parrafoProyecto:
         "Sistema para contratar y demandar a empresas de servicios de terceros.",
       enlaceProyecto: "https://github.com/EngerberthReyes/Apartado-Legal",
+    },
+    {
+      subTitulo: "Clon de YouTube [Estático]",
+      imagen: "Imagenes/Imagenes de Proyectos/Clon de Youtube.png",
+      parrafoProyecto:
+        "Simple Clon de YouTube, funcional solo en la visualización de los videos.",
+      enlaceProyecto: "https://github.com/EngerberthReyes/Clon-de-YouTube",
+    },
+    {
+      subTitulo: "Reproductor de Canciones",
+      imagen: "Imagenes/Imagenes de Proyectos/Reproductor de Canciones.png",
+      parrafoProyecto:
+        "Reproductor de música con soporte para importar archivos mediante arrastre.",
+      enlaceProyecto:
+        "https://github.com/EngerberthReyes/Reproductor-de-Canciones",
     },
   ],
   baseHabilidades: [
