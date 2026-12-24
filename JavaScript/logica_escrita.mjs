@@ -40,7 +40,7 @@ const datosPortafolio = {
   ],
   proyectos: [
     {
-      subTitulo: "Content Management System",
+      subTitulo: "Content Management System [CRUD]",
       imagen: "Imagenes/Imagenes de Proyectos/Content Management System.png",
       parrafoProyecto:
         "Es un sistema de Gestión de Contenidos en el cual se puede publicar cualquier comentario o imagen [CRUD].",
@@ -48,7 +48,7 @@ const datosPortafolio = {
         "https://github.com/EngerberthReyes/Content-Management-System",
     },
     {
-      subTitulo: "Apartado Legal",
+      subTitulo: "Apartado Legal [CRUD]",
       imagen: "Imagenes/Imagenes de Proyectos/Apartado Legal.png",
       parrafoProyecto:
         "Sistema para contratar y demandar a empresas de servicios de terceros.",
@@ -62,10 +62,10 @@ const datosPortafolio = {
       enlaceProyecto: "https://github.com/EngerberthReyes/Clon-de-YouTube",
     },
     {
-      subTitulo: "Reproductor de Canciones",
+      subTitulo: "Reproductor de Canciones [Estático]",
       imagen: "Imagenes/Imagenes de Proyectos/Reproductor de Canciones.png",
       parrafoProyecto:
-        "Reproductor de música con soporte para importar archivos mediante arrastre.",
+        "Reproductor de música con soporte para importar archivos mediante arrastre y remoción.",
       enlaceProyecto:
         "https://github.com/EngerberthReyes/Reproductor-de-Canciones",
     },
