@@ -62,19 +62,19 @@ const datosPortafolio = {
       enlaceProyecto: "https://github.com/EngerberthReyes/Clon-de-YouTube",
     },
     {
+      subTitulo: "Sistema de Facturación 2023 [Create, Read and Delete]",
+      imagen: "Imagenes/Imagenes de Proyectos/Sistema de Facturacion.png",
+      parrafoProyecto: "Un sistema para generar facturas de cualquier tienda.",
+      enlaceProyecto:
+        "https://github.com/EngerberthReyes/Sistema-de-Facturacion-2023",
+    },
+    {
       subTitulo: "Reproductor de Canciones [Estático]",
       imagen: "Imagenes/Imagenes de Proyectos/Reproductor de Canciones.png",
       parrafoProyecto:
         "Reproductor de música con soporte para importar archivos mediante arrastre y remoción.",
       enlaceProyecto:
         "https://github.com/EngerberthReyes/Reproductor-de-Canciones",
-    },
-    {
-      subTitulo: "Sistema de Facturación 2023 [Create, Read and Delete]",
-      imagen: "Imagenes/Imagenes de Proyectos/Sistema de Facturacion.png",
-      parrafoProyecto: "Un sistema para generar facturas de cualquier tienda.",
-      enlaceProyecto:
-        "https://github.com/EngerberthReyes/Sistema-de-Facturacion-2023",
     },
   ],
   baseHabilidades: [
