@@ -470,7 +470,9 @@ const leerTemaGuardado = () => {
 const guardarTema = (esOscuro) => {
   try {
     localStorage.setItem(modoTema, String(esOscuro));
-  } catch {}
+  } catch (error) {
+    console.error(error);
+  }
 };
 
 const cambiarModo = () => {

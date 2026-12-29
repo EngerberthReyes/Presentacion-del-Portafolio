@@ -13,7 +13,9 @@ const cargarTema = () => {
         { once: true },
       );
     }
-  } catch {}
+  } catch (error) {
+    console.error(error);
+  }
 };
 
 cargarTema();
